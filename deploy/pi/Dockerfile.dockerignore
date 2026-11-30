@@ -1,0 +1,10 @@
+.env
+.env.*
+data
+logs
+**/__pycache__
+**/*.pyc
+.cache
+pytorch
+.venv
+node_modules
